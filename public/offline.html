@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FretForge — Offline</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      background: #0d0b08;
+      color: #f4ecd8;
+      font-family: 'Outfit', system-ui, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 500px;
+      text-align: center;
+      animation: fadeIn 0.5s ease;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 32px;
+      font-weight: 600;
+      color: #e8b85a;
+      margin: 16px 0;
+    }
+    p { color: #a99878; line-height: 1.6; margin-bottom: 16px; }
+    .icon { font-size: 48px; margin: 24px 0; }
+    .btn {
+      background: #c8973f;
+      color: #0d0b08;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { background: #e8b85a; }
+    .tips {
+      background: #171310;
+      border: 1px solid #3a2f24;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 32px;
+      text-align: left;
+    }
+    .tips h3 { color: #e8b85a; margin-bottom: 12px; }
+    .tips li {
+      color: #a99878;
+      padding: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .tips li::before { content: "♪"; color: #e8b85a; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <div class="icon">🎸</div>
+    <h1>You're Offline</h1>
+    <p>FretForge needs an internet connection to load for the first time. Once loaded, you can practice offline — your progress will sync when you're back online.</p>
+    <button class="btn" onclick="location.reload()">⟳ Try Again</button>
+    <div class="tips">
+      <h3>💡 While you wait</h3>
+      <ul style="list-style:none">
+        <li>Practice your chord changes silently</li>
+        <li>Review the fretboard in your mind</li>
+        <li>Tap rhythm patterns on your guitar</li>
+        <li>Check your cable connections</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
