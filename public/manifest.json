@@ -1,48 +1,18 @@
 {
   "name": "FretForge — Guitar Mastery Studio",
   "short_name": "FretForge",
-  "description": "Complete guitar learning studio — from first chord to fluent improviser",
+  "description": "Complete guitar learning studio",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "orientation": "any",
   "theme_color": "#0d0b08",
   "background_color": "#0d0b08",
-  "categories": ["education", "music"],
   "icons": [
-    { "src": "/icons/icon-72.png", "sizes": "72x72", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-96.png", "sizes": "96x96", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-128.png", "sizes": "128x128", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-144.png", "sizes": "144x144", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-152.png", "sizes": "152x152", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-256.png", "sizes": "256x256", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-384.png", "sizes": "384x384", "type": "image/png", "purpose": "any maskable" },
-    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
-  ],
-  "shortcuts": [
     {
-      "name": "Learning Path",
-      "url": "/?tab=path",
-      "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
-    },
-    {
-      "name": "Fretboard",
-      "url": "/?tab=fretboard",
-      "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
-    },
-    {
-      "name": "Music Journey",
-      "url": "/?tab=songbook",
-      "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
-    },
-    {
-      "name": "Resume Practice",
-      "url": "/",
-      "icons": [{ "src": "/icons/icon-96.png", "sizes": "96x96" }]
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230d0b08'/%3E%3Ccircle cx='50' cy='55' r='28' fill='none' stroke='%23c8973f' stroke-width='4'/%3E%3Crect x='45' y='15' width='10' height='28' fill='%23c8973f'/%3E%3Ctext x='50' y='88' text-anchor='middle' fill='%23e8b85a' font-size='30'%3E🎸%3C/text%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
     }
-  ],
-  "prefer_related_applications": false,
-  "lang": "en",
-  "dir": "ltr"
+  ]
 }
